@@ -1,10 +1,10 @@
 format = 4
 id = "github.com/Long-Zixuan/EMC-LeviLamina-Release"
-version = "1.0.0"
+version = "1.0.1"
 
 [info]
 name = "ProjectEL"
-description = "ProjectE Backpacks for Bedrock Edition (LeviLamina)."
+description = "ProjectE for Bedrock Edition (LeviLamina)."
 tags = ["emc", "storage", "client"]
 logo = "https://raw.githubusercontent.com/Long-Zixuan/EMC-LeviLamina-Release/main/icon.png"
 
