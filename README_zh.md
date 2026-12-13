@@ -26,6 +26,6 @@
 
 ## 致谢
 
-- 原始 Java 版模组 **Sophisticated Backpacks**，作者 **SinKillerJ** —— 物品名称、贴图、模型与玩法设计均来自该项目，请遵守原项目的许可协议。
+- 原始 Java 版模组 **ProjectE**，作者 **SinKillerJ** —— 物品名称、贴图、模型与玩法设计均来自该项目，请遵守原项目的许可协议。
 - [LeviLamina](https://github.com/LiteLDev/LeviLamina) —— 基岩版模组加载器。
 - 移植与维护：[LoongLy](https://github.com/Long-Zixuan)。
