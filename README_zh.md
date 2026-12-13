@@ -17,7 +17,7 @@
 
 ## 截图
 
-| 背包 | 物品浏览 |
+| 转换桌 | 物品浏览 |
 | --- | --- |
 | ![截图 1](screenshot/img1.png) | ![截图 2](screenshot/img2.png) |
 
