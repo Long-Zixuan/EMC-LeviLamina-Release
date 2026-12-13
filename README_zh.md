@@ -11,7 +11,8 @@
 
 探索强大的炼金工具、物品和装置。将不需要的物品分解成能量-物质共价（EMC），并利用这些EMC创造新的物品。
 
-本模组是 Java 版同名模组在 Minecraft **基岩版** 的移植，基于 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 以**客户端模组**形式实现。
+本模组是 Java 版同名模组在 Minecraft **基岩版** 的移植，基于 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 以**客户端模组**形式实现。  
+更多物品仍在开发中   
 
 ---
 
